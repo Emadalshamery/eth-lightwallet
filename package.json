@@ -51,14 +51,14 @@
     "bignumber.js": "debris/bignumber.js#94d7146671b9719e00a09c29b01a691bc85048c2",
     "bitcore-lib": "^0.13.13",
     "bitcore-mnemonic": "^1.0.1",
-    "crypto-js": "^3.1.5",
-    "elliptic": "^3.1.0",
+    "crypto-js": "^4.2.0",
+    "elliptic": "^6.6.1",
     "ethereumjs-tx": "^1.1.1",
     "ethereumjs-util": "^4.3.1",
     "rlp": "^2.0.0",
     "scrypt-async": "^1.2.0",
     "tweetnacl": "0.13.2",
-    "web3": "^0.15.3"
+    "web3": "^4.16.0"
   },
   "devDependencies": {
     "async": "^1.4.2",
